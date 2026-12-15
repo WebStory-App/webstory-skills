@@ -1,0 +1,20 @@
+{
+  "name": "webstory",
+  "version": "1.0.0",
+  "description": "Plan and script interactive Webstory websites, prepare portrait media, and use the Webstory connector to edit drafts and request publication.",
+  "author": {
+    "name": "Webstory Tech Inc.",
+    "url": "https://getwebstory.com"
+  },
+  "homepage": "https://getwebstory.com",
+  "repository": "https://github.com/WebStory-App/webstory-skills",
+  "license": "MIT",
+  "keywords": [
+    "webstory",
+    "websites",
+    "ecommerce",
+    "video",
+    "storyboarding"
+  ],
+  "logo": "assets/logo.png"
+}

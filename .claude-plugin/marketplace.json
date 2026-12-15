@@ -1,0 +1,17 @@
+{
+  "name": "webstory-skills",
+  "owner": {
+    "name": "Webstory Tech Inc.",
+    "url": "https://getwebstory.com"
+  },
+  "plugins": [
+    {
+      "name": "webstory",
+      "source": "./",
+      "description": "Plan and script interactive Webstory websites, prepare portrait media, and use the Webstory connector to edit drafts and request publication."
+    }
+  ],
+  "metadata": {
+    "description": "Webstory tools and skills for planning and building mobile websites."
+  }
+}

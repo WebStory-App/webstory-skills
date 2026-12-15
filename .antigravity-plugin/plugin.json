@@ -1,0 +1,27 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "webstory",
+  "version": "1.0.0",
+  "description": "Plan and script interactive Webstory websites, prepare portrait media, and use the Webstory connector to edit drafts and request publication.",
+  "author": {
+    "name": "Webstory Tech Inc.",
+    "url": "https://getwebstory.com"
+  },
+  "homepage": "https://getwebstory.com",
+  "repository": "https://github.com/WebStory-App/webstory-skills",
+  "license": "MIT",
+  "keywords": [
+    "webstory",
+    "websites",
+    "ecommerce",
+    "video",
+    "storyboarding"
+  ],
+  "displayName": "Webstory",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Script a Webstory sales letter with 3D product renders.",
+    "Plan a post-purchase Webstory for a QR code on our packaging.",
+    "Review my Webstory draft and suggest a clearer main path."
+  ]
+}

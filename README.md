@@ -14,7 +14,31 @@ With Node.js installed, run this command and choose your assistant when prompted
 npx skills add WebStory-App/webstory-skills --skill webstory
 ```
 
-For a manual install, copy the entire [webstory folder](skills/webstory), including `references/`, into your assistant's skills directory. If your app accepts ZIP uploads, follow its instructions for packaging this folder. The repository as a whole contains additional files.
+### Download a skill
+
+| Assistant | Installation |
+| --- | --- |
+| Claude | [Download the Claude ZIP](https://github.com/WebStory-App/webstory-skills/releases/latest/download/Webstory-Skill-Claude.zip) and [upload it as a skill](https://support.claude.com/en/articles/12512180-use-skills-in-claude). |
+| Gemini | [Download the Gemini ZIP](https://github.com/WebStory-App/webstory-skills/releases/latest/download/Webstory-Skill-Gemini.zip) and choose [Skills → Create → Upload](https://support.google.com/gemini/answer/18977944?hl=en). |
+| Other compatible assistants | Copy the entire [webstory folder](skills/webstory), including `references/`, into the assistant's skills directory. |
+
+The two downloads contain the same instructions with the folder layout each app expects. You can also [find the skill on Skills.sh](https://skills.sh/webstory-app/webstory-skills/webstory).
+
+### Gemini CLI
+
+```sh
+gemini skills install https://github.com/WebStory-App/webstory-skills.git --path skills/webstory
+```
+
+### Install the Claude Code plugin
+
+For both the skill and a connection to Webstory, run this command in a recent version of Claude Code.
+
+```text
+/plugin install webstory --marketplace WebStory-App/webstory-skills
+```
+
+If you already installed the skill separately, choose one installation to avoid duplicate instructions. Use `/mcp` to sign in when you want to work in your account.
 
 ## Try it
 
@@ -45,4 +69,4 @@ The [main instructions](skills/webstory/SKILL.md) point your assistant to four g
 | [Creator guide](skills/webstory/references/creator-guide.md) | The editor, branding, forms, shopping, sharing and analytics |
 | [Connected work](skills/webstory/references/connected-work.md) | Using the MCP tools to build, review and publish with permission |
 
-[Product docs](https://docs.webstoryapp.com/) · [Live example](https://webstory.app/) · [Support](https://getwebstory.com/contact) · [MIT license](LICENSE)
+[Product docs](https://docs.webstoryapp.com/) · [Live example](https://webstory.app/) · [Support](https://getwebstory.com/contact) · [Privacy](https://getwebstory.com/privacy) · [MIT license](LICENSE)
