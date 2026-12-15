@@ -2,6 +2,16 @@
 
 Webstory's hosted MCP endpoint is `https://webstoryapp.com/mcp`. The user signs in through Webstory and grants access to a workspace. If tools are unavailable, keep working on scripts, assets or manual build instructions. Offer [connection help](https://docs.webstoryapp.com/agents) when account access will advance the request. Never ask for a password, session token or private sign-in link in chat.
 
+## Match the request to the right surface
+
+| Request | What to use |
+|---|---|
+| Explain a feature, plan a site or assess supplied material | Work from the brief and the relevant guide. No workspace connection is needed. |
+| Review a specific existing story | Read only the relevant map, reels or aggregate metrics. Keep suggested changes separate from saved edits. |
+| Edit a draft | Check the workspace, story and affected reels. Use the narrowest available edit and read back the result. |
+| Add a new native form, fine-tune a shared design or edit subtitles | Give the exact dashboard step for the part the connector cannot author. Reuse a verified existing form when appropriate. |
+| Make a change live | Check the whole draft and follow the approval rules below. Saving a draft leaves the published version in place. |
+
 ## Read first
 
 Use the operations exposed by the current client. Names may have a prefix. Follow their actual schemas, roles, limits and error messages.
@@ -32,8 +42,8 @@ Use the operations exposed by the current client. Names may have a prefix. Follo
 
 ## Make precise edits
 
-- `update_reel` handles title, caption, teaser (`closed_caption`), media and brand. Send only fields being changed. For changes across the story, start `replace_text` with `dry_run` true, review matches and skipped text, then apply only if the scope matches the request.
-- Inspect `list_reel_elements` before `set_button`. Edit an existing button by ID or use `replace_on_page_button` when appropriate. New buttons otherwise default to bottom center and can overlap existing controls. Check timing and warnings. `remove_button` handles editable reel buttons. `set_side_button` changes a story side button in position 1 or 2. Be clear about its story-wide effect.
+- `update_reel` handles title, caption, teaser (`closed_caption`), media and brand. Send only fields being changed. A change to the full caption can leave an old teaser in place. Check the [viewer field combinations](reels.md) and preserve a deliberate teaser unless the requested edit includes it. For changes across the story, start `replace_text` with `dry_run` true, review matches and skipped text, then apply only if the scope matches the request.
+- Inspect `list_reel_elements` before `set_button`. Edit an existing button by ID or use `replace_on_page_button` when appropriate. New buttons otherwise default to bottom center and can overlap existing controls. Check timing and warnings. `remove_button` handles editable reel buttons. `set_side_button` changes a story side button in position 1 or 2. Check which reels inherit that set. A reel with its own or hidden side buttons will display differently. For a timed on-page button, use `from_seconds` and either `until_seconds` or `until_end`. Times are relative to the start of that reel.
 - Use a verified reel ID for `jump_to_reel`. Directional actions depend on alignment. Use the actual shop and product or collection IDs for commerce. Reuse an existing form on this story with its form ID. If IDs cannot be obtained from available tools or reliable inputs, leave the binding for the dashboard. Never guess IDs or substitute an unrelated product.
 - The connector can inspect more than it can author. Full scene design, locked and shared layer edits, old-format designs, new native forms, subtitles, alignment and general catalog browsing may require the dashboard. Leave live site settings, domains, access controls and store administration to the creator in the dashboard. State exactly which part is pending and where to finish it. Return the supplied editor link when available.
 - Review `list_changes` for history. `undo_change` works on eligible draft changes for up to 30 days, subject to intervening edits and connection ownership. Uploads are Library assets. Undoing a draft change does not reverse a live publication.

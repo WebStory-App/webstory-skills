@@ -10,11 +10,25 @@ A workspace contains its own stories, brands, shops, Library, contacts, team and
 4. A design reel can start from Canvas or a template. Check placeholder copy, brand colours, fonts and product bindings. Elements can include text, photos, shapes, frames, icons, hotspots, product cards, prices and countdowns. Arrange elements relative to the media when they point at the subject, or relative to the screen when they should remain visible as media crops.
 5. **Buttons** manages destinations and placements. **Appearance** includes swipe direction, nudges, viewer tutorial and loading behaviour. Horizontal alignment moves chapters sideways and additional reels vertically. **Insights** measures performance. **Comments** handles public discussion where enabled.
 
+## Decide where an interaction belongs
+
+A **placement** is where the visitor sees a control. A **destination** is what the tap does. Several placements can reuse a destination. Check which placements use it before changing a shared form, link or product selection.
+
+| Visitor need | Where to put it | What to check |
+|---|---|---|
+| Reach the cart while browsing | A story side button in **Buttons** | A story has up to two side buttons. Each reel can inherit the set, replace it with its own set or hide it. |
+| Choose a size for one item | An on-page button on **This reel** | Check the product and variants. Hiding the side buttons leaves on-page elements independent. |
+| See the same label across the story | A shared element on **Every reel** | Check individual reel adjustments before changing the shared layer. |
+| Tap an object in a picture | A hotspot positioned relative to the media | Preview different crops. A screen-pinned control stays in its screen position as the picture crops. |
+
+**Timing.** In a 12-second reel, a product might appear from second 3 to second 9. A hotspot can be visible just for that interval. A visitor can swipe away before second 3, so keep the only route to an essential next step available throughout. For a photo or Canvas, check the static reel timeline. Preview the start, the visible interval and the loop with captions open and closed.
+
+**Example edit.** If a creator wants a different enquiry button label on one project, change that placement. If every enquiry should reach a new form, inspect all placements using the old destination, including side buttons and reel overrides. Check the result from a direct link to the project as well as from the main path.
+
+The editor allows up to 10 hotspots and 20 action-bearing scene elements per reel including shared elements, with up to 10 elements on the story layer. Most screens benefit from far fewer.
+
 ## Choose what a tap does
 
-A destination is an action. Placement determines where and how the visitor sees it. A destination can be reused. Decide whether a change belongs only on the selected button or everywhere that destination is used.
-
-- **Side buttons** can present up to two actions. An individual reel can inherit, customize or hide the set. **On-page buttons** are independent, with position and timing. **Hotspots** give an object a tappable area. The editor allows up to 10 hotspots and 20 action-bearing scene elements per reel including shared elements, with up to 10 elements on the story layer. Most screens benefit from far fewer.
 - **Navigation** can advance in a direction, jump to a particular reel, nudge to hint at more or tour a path and return. Check the route after moving reels.
 - **Contact** can open a form, email, call or WhatsApp. A form can collect fields in Webstory or use an external service. Verify the provider allows embedding and test a fallback link. For bookings, connect the real calendar or enquiry process. A button labelled “Book” by itself cannot confirm an appointment.
 - **Links** can open a site or a Link page with several destinations. Check the destination, browser behaviour and way back.

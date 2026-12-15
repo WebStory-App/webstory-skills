@@ -12,7 +12,23 @@ A reel can have both a closed caption and a caption. In Webstory, “closed” d
 | Subtitles | Synchronized speech. Generate or upload a .vtt in the dashboard, then review names, timing and line breaks. | Separate track |
 | Button label | Describe the result of the tap in a few words | 150 characters through the connector |
 
-For instance, a chapter called “Choose your size” could have the teaser “Measure from this edge”, a caption explaining the measurement, spoken subtitles and a “See sizes” button that opens the actual options. Keep the interface legible alongside subtitles. If the creator already supplied video with burned-in subtitles, avoid doubling them.
+### What visitors see when fields are empty
+
+| Closed caption | Caption | Viewer behaviour |
+|---|---|---|
+| Present | Present | Shows the closed caption. A tap replaces it with the full caption. Tap again to collapse. |
+| Present | Empty | Shows the closed caption as a static line. There is nothing to expand. |
+| Empty | 1–29 characters | Shows the full caption immediately as static text. |
+| Empty | 30 characters or more | Generates a preview from the first 30 characters of the text, trims trailing sentence punctuation and adds an ellipsis. Tap to expand. |
+| Empty | Empty | Shows no caption control. |
+
+The viewer strips markup for the automatic preview length check. Exactly 30 characters in the full caption triggers a preview when the closed caption is empty. For a short standalone line, the closed caption field can hold all 30 characters.
+
+### Example on one reel
+
+Suppose the chapter is **Will it fit?** The closed caption could read **Check the drawer first**. On expansion, the caption could read **Measure the space between the underside of the desk and the top of the drawer. Compare it with the clearance shown in the size guide.** The button **See measurements** can jump to the relevant reel.
+
+The expanded text replaces the teaser, so it should make sense on its own. A teaser promising more needs a full caption. Keep essential warnings visible without a tap. If the creator asks for “closed captions” for speech, use the subtitle track. When the intent is unclear, distinguish the reel teaser from timed dialogue before editing. Check for burned-in subtitles to avoid doubling them.
 
 ## How the viewer displays a reel
 

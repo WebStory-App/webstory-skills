@@ -62,13 +62,13 @@ For local files, use the signed-in Library or a Webstory upload page. Performanc
 
 ## Inside the skill
 
-The [main instructions](skills/webstory/SKILL.md) point your assistant to four guides as needed.
+The [main instructions](skills/webstory/SKILL.md) follow a visitor through a candle shop. Four guides cover the details an assistant may need for a particular task.
 
 | Guide | What it covers |
 | --- | --- |
-| [Story patterns](skills/webstory/references/story-patterns.md) | Chapter maps, interactive sales letters, shops, services and post-purchase guides |
-| [Reel requirements](skills/webstory/references/reels.md) | Titles, closed captions, expanded captions, subtitles, file limits and phone layouts |
-| [Creator guide](skills/webstory/references/creator-guide.md) | The editor, branding, forms, shopping, sharing and analytics |
+| [Visitor journeys and examples](skills/webstory/references/story-patterns.md) | Four live site examples, chapter maps, interactive sales letters and post-purchase guides |
+| [Reels and captions](skills/webstory/references/reels.md) | Titles, closed captions, expanded captions, subtitles, file limits and phone layouts |
+| [Creator guide](skills/webstory/references/creator-guide.md) | The editor, persistent and timed actions, branding, forms, shopping, sharing and analytics |
 | [Connected work](skills/webstory/references/connected-work.md) | Using the MCP tools to build, review and publish with permission |
 
 [Product docs](https://docs.webstoryapp.com/) · [Live example](https://webstory.app/) · [Support](https://getwebstory.com/contact) · [Privacy](https://getwebstory.com/privacy) · [MIT license](LICENSE)

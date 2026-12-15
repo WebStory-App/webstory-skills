@@ -1,52 +1,59 @@
-# Story patterns
+# Visitor journeys and examples
 
-Use these as starting points. Fit the shape to the visitor's question. A buyer holding an open box needs a different opening from someone arriving through a paid ad about the same product.
+Start with the reason someone opened the link. A buyer comparing options, an owner holding an open box and a returning visitor looking for support can all be interested in the same product. They may need different entry reels.
 
-## Draw a useful map
+## How real sites use the format
 
-Write each main title as a menu choice. For every proposed side reel, ask who needs it and which main reel creates that question. Put universal prerequisites and essential steps on the main path. Give a detour an obvious way back to the task. If the brief needs deep nesting, consider a direct jump or a separate story for a different audience.
+These examples describe public chapter maps at the time of review. The sites can change. Use the structure as inspiration. The examples establish no claims about sales or engagement.
 
-A fictional desk organizer illustrates how questions can become chapters and side reels. Buttons in a plan still need real destinations in the editor.
+### A shop with room to browse
 
-| Main chapter | Opening visual or line | Side path | Useful action |
-|---|---|---|---|
-| Find room for the sketchbook | A sketchbook catches on a loose cable. The tray slides into place. | A small-desk setup | See the fit → next chapter |
-| Will it fit? | Overhead view of a ruler against the desk edge | Compare the two tray sizes | See measurements → dimension reel |
-| Choose a finish | Both finishes under the same light | One reel per finish if texture needs a closer look | Choose options → verified product |
-| Set yours up | Hands complete the first step | A fit question | Open setup guide → published guide |
+[Pure & Co](https://pureandco.webstory.app/) puts Fragrances between a featured ceramic candle and Tall Pillar Candles. Five individual scents branch off Fragrances. A person looking for a gift can continue to Gift Box without visiting any scent reels. A person comparing scents can stay in that chapter.
 
-A catalog with many products could give each category its own chapter. A single-item campaign might need just the first three ideas. Existing customers can land directly in the setup guide.
+Apply that distinction to a new shop. An explanation of how two scents differ can deserve separate reels. Choosing a vessel or size can stay inside the product panel as a variant. A product button should open the item shown on that reel. A story-wide cart gives the shopper a way back to their selections across categories.
 
-## Interactive video sales letter
+### A service website people can skim
 
-An interactive video sales letter can run across many reels. Each video has its own 60-second limit. The main chapters carry the argument in order. Side reels let visitors pause for evidence, comparisons or common objections without requiring everyone to watch them.
+[Threshold Media](https://threshold-media.webstory.app/) uses Home, About, Portfolio, Pricing and Contact as its main chapters. Each chapter has additional reels. The names let someone who already knows the company jump straight to pricing or contact.
 
-For the organizer above, the main path could cover desk space, fit and finishes. A visitor arriving through a comparison ad could land directly on “Will it fit?” and open a side reel about drawer clearance. An on-page button can open the right product at that point. A persistent cart lets the visitor return to checkout later.
+For a similar site, a portfolio reel can lead sideways to project details. A single enquiry form can serve a button beside a project and another in Contact. Someone ready to enquire can act without finding the last chapter.
+
+### A product explanation with optional depth
+
+[Webstory's own site](https://webstory.app/) groups a tour, Shopify integration and lead capture under the chapter explaining how Webstory works. The next main chapter explains why someone might choose it. A merchant and a service business can explore different details and both reach the broader pitch.
+
+### A program with several audiences
+
+[Capernwray Australia](https://capernwrayaustralia.webstory.app/) puts a typical week and a timetable inside the Bible School chapter. Student Testimonies has its own sequence. Enrolment remains a main chapter. Someone comparing schedules can follow a different route from someone ready to apply.
+
+## Planning an interactive video sales letter
+
+The main reels can carry one continuous argument across several clips. Each video loops independently, and each has a 60-second limit. Choose chapter boundaries where a visitor might want to decide, check a claim or act. A side reel can address an objection without making everyone watch it.
+
+Here is one possible map for a fictional desk organizer. The destinations are proposals until connected to real reels and products.
+
+| Main chapter | Optional side reels | Action and result |
+|---|---|---|
+| Reclaim desk space | A setup for a narrow desk | **Check the fit** goes to the next chapter |
+| Will it fit? | Compare tray sizes → Check drawer clearance | **See measurements** jumps to the size comparison |
+| Choose a finish | A closer look at each material | **Choose options** opens the correct product with its available variants |
+
+A visitor arriving at the measurement reel through a comparison ad needs to know which organizer the measurements describe. Give that visitor a route to the product even if they skipped the opening. Keep essential eligibility or fit restrictions visible to people who stay on the main path.
 
 ## After purchase, onboarding and instructions
 
-A QR code on packaging can lead straight to the correct model's setup guide. A returning customer can use the chapter menu or a direct reel link to find one step again.
+A packaging QR code could take an owner directly to a setup guide for their model. For the organizer above, a separate story could use the following structure.
 
-- Keep prerequisites, warnings and required steps from the approved instructions on the main path. Visitors can skip side reels.
-- A “Mine looks different” side path can show troubleshooting. A jump button can return to the step or lead to support.
-- Reels loop, so someone can watch the same step while working. A diagram on a photo or Canvas reel can keep a reference visible. Leave critical instructions visible without sound or caption expansion.
-- Reaching the last chapter measures navigation. To assess successful setup, look for a separate signal such as a confirmation form or a support outcome.
+| Main chapter | What the owner needs | Optional detail |
+|---|---|---|
+| Identify your model | Recognize the correct parts and prerequisites | Compare similar models |
+| Install the tray | Follow the approved steps in order | Resolve a mismatch, then jump back to the interrupted step |
+| Check the result | Compare the finished setup with the expected state | Open the correct support form |
 
-## Shops and collections
+Keep required steps and warnings on the main path. Use the manufacturer's instructions for the actual procedure. Flag missing details. A looping video can show an operation repeatedly while a photo or Canvas reel can hold a reference diagram. Someone returning later can reach a named step through the chapter menu or a direct link.
 
-A category can have a main reel and a side reel for each product. Choices such as size and finish can remain variants in the product panel. Use separate reels when a choice warrants its own explanation.
+For software onboarding, the same pattern can connect a task to its expected result, with an alternate screen or troubleshooting beside it. Reaching the last reel measures navigation. To assess success, look for a separate signal such as a completed setup or a support outcome.
 
-A shop-wide cart can coexist with reel-specific purchase buttons. Confirm that each button opens the intended item. Catalog prices can vary by variant.
+## Check a proposed route
 
-## Services, portfolios and enquiries
-
-The chapter menu can double as a list of services or projects. A project can have side reels with supporting details and an enquiry button that opens a form. A persistent booking action lets someone act before the final chapter.
-
-## Public examples to explore
-
-- [Webstory](https://webstory.app/) uses the product to explain itself.
-- [Pure & Co](https://pureandco.webstory.app/) illustrates founder-led shopping.
-- [Threshold Media](https://threshold-media.webstory.app/) illustrates service navigation.
-- [Capernwray Australia](https://capernwrayaustralia.webstory.app/) illustrates program detail and student perspectives.
-
-These sites can change. Use them for structural inspiration. Create original material or use assets the creator has permission to use.
+Try the main path alone, a visitor starting on a side reel, and a returning visitor who knows what they want. For each, identify the first screen, the available next moves, the result of a tap and a way to continue. If an answer seems to require a branch inside a branch, consider a jump to an existing reel, a new chapter or a separate linked story.
