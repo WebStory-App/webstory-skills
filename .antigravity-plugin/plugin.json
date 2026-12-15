@@ -1,8 +1,8 @@
 {
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "webstory",
-  "version": "1.0.0",
-  "description": "Plan and script interactive Webstory websites, prepare portrait media, and use the Webstory connector to edit drafts and request publication.",
+  "version": "1.0.1",
+  "description": "Understand Webstory chapters, reels and interactions. Plan a site or use the Webstory connector to edit drafts and request publication.",
   "author": {
     "name": "Webstory Tech Inc.",
     "url": "https://getwebstory.com"
@@ -20,7 +20,7 @@
   "displayName": "Webstory",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
-    "Script a Webstory sales letter with 3D product renders.",
+    "Map a Webstory sales letter with a side path for product comparisons.",
     "Plan a post-purchase Webstory for a QR code on our packaging.",
     "Review my Webstory draft and suggest a clearer main path."
   ]

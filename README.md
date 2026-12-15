@@ -2,9 +2,9 @@
 
 # Webstory Skills
 
-The official [Webstory](https://getwebstory.com/) skill helps your AI assistant turn an idea into a website people can swipe through, one full-screen reel at a time. Visitors follow the main chapters, explore details on side paths and take action when they're ready.
+The official [Webstory](https://getwebstory.com/) skill gives your AI assistant context about how Webstory websites work. It explains how visitors move between chapters, what fits in a reel, how captions and buttons appear, and which changes affect a live site.
 
-Use it for a single script, a set of 3D product renders, an interactive sales letter or a complete customer onboarding guide. You can start without a Webstory account.
+Use that context to plan a new site, adapt existing material or review a draft. You choose how to make the content. You can start without a Webstory account.
 
 ## Install the skill
 
@@ -44,7 +44,7 @@ If you already installed the skill separately, choose one installation to avoid 
 
 **Sell a product through a demonstration**
 
-> Write a Webstory video sales letter for a desk lamp. Plan three portrait 3D renders that show the light changing from reading to drawing. Give shoppers a side path to compare finishes.
+> Map a Webstory video sales letter for a desk lamp. Which reels belong on the main path? Where could shoppers compare finishes and return to the offer?
 
 **Help someone who already bought it**
 
@@ -56,7 +56,9 @@ If you already installed the skill separately, choose one installation to avoid 
 
 ## Connect your workspace
 
-For the third example, connect [Webstory MCP](https://github.com/WebStory-App/webstory-mcp) in an assistant that supports remote MCP. Use `https://webstoryapp.com/mcp`, sign in with Webstory and choose a workspace and permissions. Installing the skill alone gives the assistant no account access. Media generation depends on the creative tools available in your assistant.
+For the third example, connect [Webstory MCP](https://github.com/WebStory-App/webstory-mcp) in an assistant that supports remote MCP. Use `https://webstoryapp.com/mcp`, sign in with Webstory and choose a workspace and permissions. Installing the skill alone gives the assistant no account access. The standalone skill contains five Markdown files. The plugin also offers the optional Webstory connection.
+
+For local files, use the signed-in Library or a Webstory upload page. Performance reviews use aggregate metrics. The skill leaves domain, access and store settings to the creator in the dashboard. Publishing requires an explicit request and follows your Webstory approval settings.
 
 ## Inside the skill
 
@@ -65,7 +67,7 @@ The [main instructions](skills/webstory/SKILL.md) point your assistant to four g
 | Guide | What it covers |
 | --- | --- |
 | [Story patterns](skills/webstory/references/story-patterns.md) | Chapter maps, interactive sales letters, shops, services and post-purchase guides |
-| [Production](skills/webstory/references/production.md) | Scripts, filming, 3D scenes, media specifications and phone layouts |
+| [Reel requirements](skills/webstory/references/reels.md) | Titles, closed captions, expanded captions, subtitles, file limits and phone layouts |
 | [Creator guide](skills/webstory/references/creator-guide.md) | The editor, branding, forms, shopping, sharing and analytics |
 | [Connected work](skills/webstory/references/connected-work.md) | Using the MCP tools to build, review and publish with permission |
 

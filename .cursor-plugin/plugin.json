@@ -1,7 +1,7 @@
 {
   "name": "webstory",
-  "version": "1.0.0",
-  "description": "Plan and script interactive Webstory websites, prepare portrait media, and use the Webstory connector to edit drafts and request publication.",
+  "version": "1.0.1",
+  "description": "Understand Webstory chapters, reels and interactions. Plan a site or use the Webstory connector to edit drafts and request publication.",
   "author": {
     "name": "Webstory Tech Inc.",
     "url": "https://getwebstory.com"
